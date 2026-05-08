@@ -1,0 +1,29 @@
+curl --location 'http://0.0.0.0:8000/api/v1/orders/checkout' \
+--header 'accept: application/json' \
+--header 'Content-Type: application/json' \
+--data '{
+    "originId": "69fc8cd43942f2491fc1af14",
+    "menuId": "69fc8cd43942f2491fc1af19",
+    "items": [
+        {
+            "menuItemId": "item_classic_burger",
+            "quantity": 1
+        }
+    ],
+    "paymentMethod": "wallet",
+    "customerInfo": {
+        "name": "Alice",
+        "phone": "1234567890"
+    },
+    "variation_id": "var_single",
+    "modifiers": [
+        {
+            "id": "mod_toppings",
+            "options": [
+                {
+                    "id": "opt_cheese"
+                }
+            ]
+        }
+    ]
+}'

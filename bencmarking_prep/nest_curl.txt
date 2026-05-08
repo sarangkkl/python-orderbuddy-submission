@@ -1,0 +1,49 @@
+curl --location 'http://localhost:8002/order-app/cart/preview-order' \
+--header 'Content-Type: application/json' \
+--data '{
+    "restaurantId": "rest_1",
+    "locationId": "69fc8cd43942f2491fc1af13",
+    "locationSlug": "demo-downtown",
+    "origin": {
+        "id": "69fc8cd43942f2491fc1af14",
+        "name": "Table 1"
+    },
+    "customer": {
+        "name": "Gaurav",
+        "phone": ""
+    },
+    "items": [
+        {
+            "id": "69fc8f9de5eb4bda022e592d",
+            "menuItemId": "item_classic_burger",
+            "name": "Classic Burger",
+            "price": 1449,
+            "notes": "",
+            "variants": [
+                {
+                    "id": "var_single",
+                    "name": "Single Patty",
+                    "priceCents": 1299
+                }
+            ],
+            "modifiers": [
+                {
+                    "id": "mod_toppings",
+                    "name": "Toppings",
+                    "options": [
+                        {
+                            "id": "opt_cheese",
+                            "name": "Cheddar Cheese",
+                            "priceCents": 150
+                        }
+                    ]
+                }
+            ],
+            "stationTags": [
+                "kitchen",
+                "grill"
+            ]
+        }
+    ],
+    "getSms": false
+}'

@@ -1,0 +1,14 @@
+[run]
+source = app
+omit =
+    app/database.py
+    app/repository/base.py
+    app/config.py
+    app/core/logging.py
+
+[report]
+exclude_lines =
+    pragma: no cover
+    if __name__ == .__main__.:
+    \.\.\.
+show_missing = true
